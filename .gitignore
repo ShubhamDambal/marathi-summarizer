@@ -1,0 +1,10 @@
+# .gitignore
+prepared_data/
+tokenized_ds/
+indicbart_finetuned*/
+*.zip
+venv/
+__pycache__/
+short_dataset/
+medlong_dataset/
+prepared_small_data/
